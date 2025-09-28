@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DURBAN GALLERY</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">DISCOVER DURBAN</div>
+                <ul class="nav-links">
+                    <li><a href="../index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="gallery.html" class="active">GALLERY</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Gallery -->
+    <main class="container">
+        <!-- Weather Info -->
+        <section class="content-section">
+            <div id="weather-info"></div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="section-title">DURBAN GALLERY</h2>
+            
+            <!-- Filter buttons -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Images</button>
+                <button class="filter-btn" data-filter="beaches">Beaches</button>
+                <button class="filter-btn" data-filter="attractions">Attractions</button>
+                <button class="filter-btn" data-filter="city">City Views</button>
+                <button class="filter-btn" data-filter="nature">Nature</button>
+                <button class="filter-btn" data-filter="shopping">Shopping</button>
+            </div>
+            
+            <!-- Gallery grid -->
+            <div class="gallery" id="gallery-container">
+                <!-- Images will be dynamically inserted by JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Discover Durban by LIBAKISO MOHLAHATSA</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
